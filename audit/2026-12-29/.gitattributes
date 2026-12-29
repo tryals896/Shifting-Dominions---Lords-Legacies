@@ -1,0 +1,2 @@
+# Register files: GitHub collapses them in the diff and shows them as searchable tables.
+*.csv linguist-generated=true
